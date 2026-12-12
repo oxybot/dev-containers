@@ -10,7 +10,7 @@ Provides multiple variants that supports both arm64 and amd64 architectures, wit
 A universal image providing **node**, **.net** and **python** capabilities.
 
 ```bash
-docker pull ghcr.io/oxybot/dev-containers/universal:latest
+docker pull ghcr.io/oxybot/universal:latest
 ```
 
 See detailed documentation: [universal.md](./universal.md).
@@ -20,7 +20,7 @@ See detailed documentation: [universal.md](./universal.md).
 An image focused on **javascript** and **typescript** development.
 
 ```bash
-docker pull ghcr.io/oxybot/dev-containers/node:latest
+docker pull ghcr.io/oxybot/node:latest
 ```
 
 See detailed documentation: [node.md](./node.md).
