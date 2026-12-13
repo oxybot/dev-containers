@@ -12,7 +12,7 @@ log "Smoke test (universal): validate node and npm are available"
 run_in_image "$IMAGE_TAG" 'node -v && npm -v'
 
 log "Smoke test (universal): validate pnpm is available"
-run_in_image "$IMAGE_TAG" 'pnpm -v'
+run_in_image "$IMAGE_TAG" '/home/vscode/.local/share/pnpm/bin/pnpm -v'
 
 log "Smoke test (universal): validate python3 and dotnet are available"
 run_in_image "$IMAGE_TAG" 'python3 --version && dotnet --version'

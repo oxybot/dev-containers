@@ -12,7 +12,7 @@ log "Smoke test (node): validate node and npm are available"
 run_in_image "$IMAGE_TAG" 'node -v && npm -v'
 
 log "Smoke test (node): validate pnpm is available"
-run_in_image "$IMAGE_TAG" 'pnpm -v'
+run_in_image "$IMAGE_TAG" '/home/vscode/.local/share/pnpm/bin/pnpm -v'
 
 log "Smoke test (node): validate Playwright CLI is available"
 run_in_image "$IMAGE_TAG" 'npx playwright --version'
