@@ -23,7 +23,7 @@ RUN printf '%s\n' \
 
 # Ensure latest pnpm are installed
 USER ${USERNAME}
-RUN npm install -g pnpm@latest
+RUN wget -qO- https://get.pnpm.io | env ENV="$HOME/.bashrc" SHELL="$(which bash)" bash -
 
 # Finalize the image
 WORKDIR /home/${USERNAME}
